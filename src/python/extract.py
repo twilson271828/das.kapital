@@ -6,7 +6,9 @@ import  tarfile
 import databento as db
 import pandas as pd
 
-
+#place in the same folder as the zst files,
+#this script extracts them as csv files
+#to a folder called csv
 
 
 def extract_zst(file_path):
